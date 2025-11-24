@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Cronograma Capilar</title>
+    <!-- Incluindo a fonte Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main id="app">
+
+        <!-- Cabeçalho Principal e Topo -->
+        <div id="top">
+            <div id="avatar"></div>
+            <h1 style="flex-grow: 1; text-align: center; margin: 0;">Cronograma Capilar</h1>
+            <button id="chat-btn">💬</button>
+        </div>
+
+        <!-- Seção 1: Informações da Usuária -->
+        <section class="card">
+            <h2>✨ Informações da Usuária</h2>
+
+            <label for="nome">Nome (opcional)</label>
+            <input type="text" id="nome" placeholder="Digite seu nome...">
+
+            <h3>Tipo de Cabelo</h3>
+            <div class="opcoes" id="tipo-cabelo">
+                <button>Liso</button>
+                <button>Ondulado</button>
+                <button>Cacheado</button>
+                <button>Crespo</button>
+            </div>
+
+            <label for="couro-cabeludo">Couro Cabeludo</label>
+            <select id="couro-cabeludo">
+                <option>Normal</option>
+                <option>Oleoso</option>
+                <option>Seco</option>
+                <option>Sensível</option>
+            </select>
+
+            <h3>Objetivos Principais (Prioridade)</h3>
+            <div class="objetivos">
+                <!-- Usando inputs de texto para os objetivos como no snippet 3 -->
+                <input type="text" placeholder="Hidratação">
+                <input type="text" placeholder="Nutrição">
+                <input type="text" placeholder="Reconstrução">
+                <input type="text" placeholder="Crescimento">
+            </div>
+
+            <h3>Possui Química?</h3>
+            <div class="opcoes" id="tem-quimica">
+                <button>Sim</button>
+                <button>Não</button>
+            </div>
+
+            <h3 style="margin-bottom: 0;">Tratamentos por semana</h3>
+            <p class="freq">3 vezes por semana (Recomendado)</p>
+        </section>
+
+        <!-- Seção 2: Geração do Cronograma -->
+        <section class="card">
+            <h2>📅 Geração e Dias</h2>
+
+            <h3>Dias Disponíveis</h3>
+            <div class="dias" id="dias-disponiveis">
+                <button>Seg</button>
+                <button>Ter</button>
+                <button>Qua</button>
+                <button>Qui</button>
+                <button>Sex</button>
+                <button>Sáb</button>
+                <button>Dom</button>
+            </div>
+
+            <label for="num-semanas">Semanas a serem geradas</label>
+            <input type="number" id="num-semanas" placeholder="Ex: 4 semanas" value="4">
+
+            <button class="botao-gerar">Gerar Cronograma Personalizado</button>
+
+            <div class="cronograma-resultado">
+                <h3>Cronograma Gerado</h3>
+                <p>O seu cronograma de tratamento capilar personalizado aparecerá aqui após a geração.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé Fixo (Navegação Inferior) -->
+    <footer class="rodape">
+        <button title="Início">🏠</button>
+        <button title="Histórico">📚</button>
+        <button title="Produtos">🛒</button>
+        <button title="Perfil">👤</button>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
